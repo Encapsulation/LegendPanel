@@ -6,12 +6,12 @@ LegendPanel is a SteamVR panel that sits on your wrist or in the room, in 15 com
 
 ## ⬇️ Download
 
-<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-400.png" alt="Download Legend Panel 4.0.0" width="371"></a>
+<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-401.png" alt="Download Legend Panel 4.0.1" width="371"></a>
 
 One file: no installer, nothing to unpack. To update, replace the exe; your settings are kept. [All releases](https://github.com/Encapsulation/LegendPanel/releases)
 
-**VirusTotal (4.0.0):** [0 of 68 security vendors flagged it](https://www.virustotal.com/gui/file/d3c8d4b90141faf980563db27bfd8770d64768b0caf90822056b34c890abd940)  
-SHA256: `d3c8d4b90141faf980563db27bfd8770d64768b0caf90822056b34c890abd940`
+**VirusTotal (4.0.1):** [0 of 68 security vendors flagged it](https://www.virustotal.com/gui/file/09ed95d48fe378b015d94a207e7ee87c78c419baf91f56cbb8b64307ed9a8f10)  
+SHA256: `09ed95d48fe378b015d94a207e7ee87c78c419baf91f56cbb8b64307ed9a8f10`
 
 Windows may show "Windows protected your PC" the first time, because the app isn't code-signed yet. Click **More info**, then **Run anyway**.
 
@@ -98,6 +98,15 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 ### The menu
 - Every setting in VR and in the desktop window, with an explanation on hover. Settings search finds any of them, by keyword or (optional, on your PC) by meaning. Without eye control, the panel's Menu opens the full menu in VR; with it, the eye-tracked menu.
 - A tutorial on the first start and with each new version, and settings backup with undo.
+
+## What's new in 4.0.1
+
+- Show when for every screen on the Your screens page, a When away slider (0 to 100%) and smoother fading.
+- Dock angle: screens, the keyboard and the panel dock at the angle you held or threw them, with a ghost that shows it.
+- Close with its app, a Hide button on each screen's bar, and floor center size and opacity.
+- Fixes: Restart as admin, the keyboard on text fields, hover ticks in the VR menu.
+
+[Full 4.0.1 notes](RELEASE_4.0.1.md)
 
 ## What's new in 4.0
 
