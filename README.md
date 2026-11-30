@@ -6,12 +6,12 @@ LegendPanel is a SteamVR panel that sits on your wrist or in the room, in 15 com
 
 ## ⬇️ Download
 
-<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-401.png" alt="Download Legend Panel 4.0.1" width="371"></a>
+<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-410.png" alt="Download Legend Panel 4.1.0" width="371"></a>
 
 One file: no installer, nothing to unpack. To update, replace the exe; your settings are kept. [All releases](https://github.com/Encapsulation/LegendPanel/releases)
 
-**VirusTotal (4.0.1):** [0 of 68 security vendors flagged it](https://www.virustotal.com/gui/file/09ed95d48fe378b015d94a207e7ee87c78c419baf91f56cbb8b64307ed9a8f10)  
-SHA256: `09ed95d48fe378b015d94a207e7ee87c78c419baf91f56cbb8b64307ed9a8f10`
+**VirusTotal (4.1.0):** [0 of 61 security vendors flagged it](https://www.virustotal.com/gui/file/1150d1e9c2ab8f88b83c969bfd3b16cd21d4ad5322ce79e8fa2542e15ce04312)  
+SHA256: `1150d1e9c2ab8f88b83c969bfd3b16cd21d4ad5322ce79e8fa2542e15ce04312`
 
 Windows may show "Windows protected your PC" the first time, because the app isn't code-signed yet. Click **More info**, then **Run anyway**.
 
@@ -98,6 +98,16 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 ### The menu
 - Every setting in VR and in the desktop window, with an explanation on hover. Settings search finds any of them, by keyword or (optional, on your PC) by meaning. Without eye control, the panel's Menu opens the full menu in VR; with it, the eye-tracked menu.
 - A tutorial on the first start and with each new version, and settings backup with undo.
+
+## What's new in 4.1
+
+- Bendy beam: the steadied laser bends from your controller into its spot instead of looking detached.
+- Curve the panel and the keyboard with the stick; screens docked to a curved panel curve with it, and hinging keeps everything on the arc.
+- Laser corners resize the free-standing panel and keyboard, and docked resizing keeps its gap.
+- Either hand for the panel's own actions, and play / pause for streams that ignore it.
+- Fixes: the playspace drag when running as administrator, hinge bars on curved parts, screen buttons hidden behind a docked panel.
+
+[Full 4.1.0 notes](RELEASE_4.1.0.md)
 
 ## What's new in 4.0.1
 
