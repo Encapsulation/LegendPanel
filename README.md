@@ -6,12 +6,12 @@ LegendPanel is a SteamVR panel that sits on your wrist or in the room, in 15 com
 
 ## ⬇️ Download
 
-<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-410.png" alt="Download Legend Panel 4.1.0" width="371"></a>
+<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-411.png" alt="Download Legend Panel 4.1.1" width="371"></a>
 
 One file: no installer, nothing to unpack. To update, replace the exe; your settings are kept. [All releases](https://github.com/Encapsulation/LegendPanel/releases)
 
-**VirusTotal (4.1.0):** [0 of 61 security vendors flagged it](https://www.virustotal.com/gui/file/1150d1e9c2ab8f88b83c969bfd3b16cd21d4ad5322ce79e8fa2542e15ce04312)  
-SHA256: `1150d1e9c2ab8f88b83c969bfd3b16cd21d4ad5322ce79e8fa2542e15ce04312`
+**VirusTotal (4.1.1):** [0 of 60 security vendors flagged it](https://www.virustotal.com/gui/file/1364153ca84bede24eafb3a056d5d24fed75b65652ac5932d6d3634fc1dcc3f9)  
+SHA256: `1364153ca84bede24eafb3a056d5d24fed75b65652ac5932d6d3634fc1dcc3f9`
 
 Windows may show "Windows protected your PC" the first time, because the app isn't code-signed yet. Click **More info**, then **Run anyway**.
 
@@ -98,6 +98,12 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 ### The menu
 - Every setting in VR and in the desktop window, with an explanation on hover. Settings search finds any of them, by keyword or (optional, on your PC) by meaning. Without eye control, the panel's Menu opens the full menu in VR; with it, the eye-tracked menu.
 - A tutorial on the first start and with each new version, and settings backup with undo.
+
+## What's new in 4.1.1
+
+- Fixed: the panel and the watch flickering with the latest SteamVR update, and a corner handle staying lit.
+
+[Full 4.1.1 notes](RELEASE_4.1.1.md)
 
 ## What's new in 4.1
 
