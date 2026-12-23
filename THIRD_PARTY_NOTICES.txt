@@ -22,6 +22,10 @@ Downloaded at first use of voice typing, not included in LegendPanel (see 9 and 
 Carried inside the exe as a file, written out only when Sticks as gamepad is turned on:
 11  ViGEmClient (Nefarius)                       x64 DLL               MIT
 
+Used by the Linux helper, carried inside the exe and written out only on Linux:
+12  PipeWire / SPA headers (compiled in)         1.0.2                 MIT
+The helper loads X11, PipeWire and D-Bus libraries from the Linux system at run time; they are not included.
+
 LegendPanel loads NVIDIA's nvml.dll from the installed NVIDIA driver at run time when it
 is present. LegendPanel loads vulkan-1.dll (the Vulkan loader that comes with the GPU
 driver) from Windows' System32 folder when it is present; it is not included.
@@ -484,3 +488,27 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+12. PipeWire / SPA headers (https://pipewire.org)
+==============================================================================
+Copyright (c) 2018 Wim Taymans
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice (including the next
+paragraph) shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.

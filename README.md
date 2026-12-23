@@ -1,17 +1,17 @@
 # LegendPanel
 
-![LegendPanel 4.0](docs/legendpanel-hero-400.png)
+![LegendPanel 4.2](docs/legendpanel-hero-420.png)
 
 LegendPanel is a SteamVR panel that sits on your wrist or in the room, in 15 common languages. Find any setting with the search box, with optional local semantic search that runs entirely on your PC. Make it yours with 24 themes and 28 live GPU skins for the panel, the watch and the keyboard, and wear a Skeleton watch with a real gear train (in 3D, in stereo) or the Holo HUD. See your frame times, GPU and CPU use with every core, memory, batteries and eye tracking without leaving VR. Put your monitors and windows in VR, show or hide each one, tilt and curve them, and dock them into assemblies whose edges meet. Steady hold's advanced filtering keeps what you hold steady, clicks land where you aimed, and the VR keyboard has local voice typing. Night mode, color-blind modes, a playspace center marker, Game mode, media and sound controls and, with LegendEye, eye and face tracking controls. Free to use.
 
 ## ⬇️ Download
 
-<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-411.png" alt="Download Legend Panel 4.1.1" width="371"></a>
+<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-420.png" alt="Download Legend Panel 4.2.0" width="371"></a>
 
-One file: no installer, nothing to unpack. To update, replace the exe; your settings are kept. [All releases](https://github.com/Encapsulation/LegendPanel/releases)
+One file: no installer, nothing to unpack. On Linux, also get **install-linux.sh** ([how to install](#linux)). To update, replace the exe; settings are kept. [All releases](https://github.com/Encapsulation/LegendPanel/releases)
 
-**VirusTotal (4.1.1):** [0 of 60 security vendors flagged it](https://www.virustotal.com/gui/file/1364153ca84bede24eafb3a056d5d24fed75b65652ac5932d6d3634fc1dcc3f9)  
-SHA256: `1364153ca84bede24eafb3a056d5d24fed75b65652ac5932d6d3634fc1dcc3f9`
+**VirusTotal (4.2.0):** [0 of 70 security vendors flagged it](https://www.virustotal.com/gui/file/81ea8a7884fe15a8dc9629edff1e2e54329a1fa52dd70f35a12258dda939c2f3)  
+SHA256: `81ea8a7884fe15a8dc9629edff1e2e54329a1fa52dd70f35a12258dda939c2f3`
 
 Windows may show "Windows protected your PC" the first time, because the app isn't code-signed yet. Click **More info**, then **Run anyway**.
 
@@ -75,6 +75,7 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 - 6DOF orient: tilt, turn and roll your whole playspace with a chord, snap back with another.
 - Teleport: hold, aim the arc, let go. Glide or jump, or one button for teleport and drag.
 - Space drag with momentum, friction and gravity, stick turn, Fix floor and Reset space.
+- Hide walls: SteamVR's boundary walls stay hidden, on by default (Space > Space Setup).
 - Summon: click both sticks and the panel (or the watch) comes to you.
 
 ### Eyes and face (with LegendEye)
@@ -98,6 +99,14 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 ### The menu
 - Every setting in VR and in the desktop window, with an explanation on hover. Settings search finds any of them, by keyword or (optional, on your PC) by meaning. Without eye control, the panel's Menu opens the full menu in VR; with it, the eye-tracked menu.
 - A tutorial on the first start and with each new version, and settings backup with undo.
+
+## What's new in 4.2
+
+- **Linux:** LegendPanel runs beside the Linux SteamVR, with the Linux desktop and its windows as screens in VR. [Install on Linux](#linux)
+- **Hide walls:** hides SteamVR's boundary walls, on by default. Turn it off in Space > Space Setup to show them.
+- Fixed: the red corner handle staying up after the panel is hidden.
+
+[Full 4.2.0 notes](RELEASE_4.2.0.md)
 
 ## What's new in 4.1.1
 
@@ -158,17 +167,54 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 [Full 3.0 notes](RELEASE_3.0.0.md)
 
 ## Requirements
-- Windows 10 or 11 (64-bit)
+- Windows 10 or 11 (64-bit), or Linux with Proton (see [Linux](#linux))
 - SteamVR
 - Any SteamVR headset. Index, Quest/Touch, Vive, Windows Mixed Reality, Cosmos and Reverb G2 controllers are supported.
 - For eye tracking, the eye-tracked menu and the LegendEye remote: [LegendEye](https://github.com/Encapsulation/LegendEye) 5.0 or later
 
 ## Getting started
-1. Run LegendPanel.exe. It starts in the Windows tray, with no window.
+1. Run LegendPanel.exe. It starts in the Windows tray, with no window. On Linux, see [Linux](#linux).
 2. Put on your headset. The first time, the panel asks whether to start with SteamVR. Look at **Yes** or point your laser at it.
 3. Turn your left wrist toward you to see the panel. Squeeze the grip with your other hand to pick it up and move it. Let go on a wrist to wear it there, or anywhere else to leave it in the room.
 
 You can also open the panel from its button in the SteamVR dashboard's bottom bar, and change every setting from the tray icon.
+
+## Linux
+
+LegendPanel runs on Linux through Proton, beside the Linux SteamVR. The Linux desktop and its windows can be screens in VR, with clicks and typing.
+
+### Install
+1. Install SteamVR.
+2. Download **LegendPanel.exe** and **install-linux.sh** from the [latest release](https://github.com/Encapsulation/LegendPanel/releases/latest) into one folder.
+3. In that folder, run this. If Proton is missing, it offers to download it:
+   ```
+   bash install-linux.sh
+   ```
+4. Start SteamVR, then open **LegendPanel** from the app menu. To start it with SteamVR every time: in the panel, **App > Settings & updates > Start with SteamVR**.
+
+Update: run `install-linux.sh` again with the new exe. Remove: `bash install-linux.sh --uninstall`. Check what it found: `legendpanel check`. Stop: `legendpanel stop`.
+
+### Install by hand
+Without the script:
+1. Make a folder for its Proton prefix, for example `~/.local/share/legendpanel/proton`.
+2. With SteamVR already running, start it like this (change the paths to match):
+   ```
+   STEAM_COMPAT_DATA_PATH=~/.local/share/legendpanel/proton \
+   STEAM_COMPAT_CLIENT_INSTALL_PATH=~/.local/share/Steam \
+   SteamGameId=0 \
+   ~/.local/share/Steam/compatibilitytools.d/GE-Proton<version>/proton run /path/to/LegendPanel.exe --steamvr
+   ```
+   - `SteamGameId=0` lets Proton set up VR for the prefix. Do **not** set `SteamAppId`: with it, SteamVR ignores the panel's own controller bindings.
+   - SteamVR must already be running when the prefix starts, or Proton marks VR as missing until that prefix closes completely.
+
+### What works on Linux
+- The panel, the watch, the keyboard, playspace drag and turn, floor fix and binds.
+- Screens: the desktop and windows, with laser clicks, scrolling and typing.
+- Tested desktops: KDE Plasma 6.6 and GNOME 42 and 50 (Wayland), sway (Wayland, view only), and XFCE, Cinnamon, MATE, KDE and Openbox (X11).
+- Wayland: opening Screens > Monitors makes the desktop ask before sharing. On KDE, press **Approve**. On GNOME, turn on **Allow Remote Interaction**, then press **Share**; without it, screens are view only. sway and other desktops without remote control are view only. Windows of X11 apps show too. On GNOME, only characters on the current keyboard layout type.
+- Not on Linux yet: a screen's brightness, contrast and tint, tilting the playspace, Windows media and audio controls, and eye tracking controls.
+
+Text looks sharpest with the Linux desktop at a high resolution and display scaling.
 
 ## Earlier releases
 
@@ -289,7 +335,7 @@ You can also open the panel from its button in the SteamVR dashboard's bottom ba
 </details>
 
 ## Settings
-Settings are saved in `%LOCALAPPDATA%\LegendEye\info_panel.json`. Start with SteamVR can be turned on or off under **Tools** in the panel's menu or from the tray icon.
+Settings are saved in `%LOCALAPPDATA%\LegendEye\info_panel.json`. On Linux: `~/.local/share/legendpanel/proton/pfx/drive_c/users/steamuser/AppData/Local/LegendEye/info_panel.json`. Start with SteamVR is under **App > Settings & updates** in the panel's menu, and on the tray icon.
 
 ## License
 Free to use. See [LICENSE.txt](LICENSE.txt) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
