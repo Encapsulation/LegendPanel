@@ -6,12 +6,12 @@ LegendPanel is a SteamVR panel that sits on your wrist or in the room, in 15 com
 
 ## ⬇️ Download
 
-<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-420.png" alt="Download Legend Panel 4.2.0" width="371"></a>
+<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-421.png" alt="Download Legend Panel 4.2.1" width="371"></a>
 
 One file: no installer, nothing to unpack. On Linux, also get **install-linux.sh** ([how to install](#linux)). To update, replace the exe; settings are kept. [All releases](https://github.com/Encapsulation/LegendPanel/releases)
 
-**VirusTotal (4.2.0):** [0 of 70 security vendors flagged it](https://www.virustotal.com/gui/file/81ea8a7884fe15a8dc9629edff1e2e54329a1fa52dd70f35a12258dda939c2f3)  
-SHA256: `81ea8a7884fe15a8dc9629edff1e2e54329a1fa52dd70f35a12258dda939c2f3`
+**VirusTotal (4.2.1):** [0 of 70 security vendors flagged it](https://www.virustotal.com/gui/file/f6a6512148c7a54f737ec69eb9bbecb9b91fd746c0c878b5a7ed7160173974df)  
+SHA256: `f6a6512148c7a54f737ec69eb9bbecb9b91fd746c0c878b5a7ed7160173974df`
 
 Windows may show "Windows protected your PC" the first time, because the app isn't code-signed yet. Click **More info**, then **Run anyway**.
 
@@ -99,6 +99,14 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 ### The menu
 - Every setting in VR and in the desktop window, with an explanation on hover. Settings search finds any of them, by keyword or (optional, on your PC) by meaning. Without eye control, the panel's Menu opens the full menu in VR; with it, the eye-tracked menu.
 - A tutorial on the first start and with each new version, and settings backup with undo.
+
+## What's new in 4.2.1
+
+- Buttons work without a SteamVR room setup, Skeleton 3D shows one watch after a SteamVR restart, and Recenter works on thrown and locked panels.
+- Scroll and right-click go to the window under the laser, also when another window covers it. The watch lists every open screen.
+- Linux: key binds reach native games and apps, and autostart connects when SteamVR starts slowly.
+
+[Full 4.2.1 notes](RELEASE_4.2.1.md)
 
 ## What's new in 4.2
 
@@ -208,11 +216,11 @@ Without the script:
    - SteamVR must already be running when the prefix starts, or Proton marks VR as missing until that prefix closes completely.
 
 ### What works on Linux
-- The panel, the watch, the keyboard, playspace drag and turn, floor fix and binds.
+- The panel, the watch, the keyboard, playspace drag and turn, floor fix, binds and key binds.
 - Screens: the desktop and windows, with laser clicks, scrolling and typing.
 - Tested desktops: KDE Plasma 6.6 and GNOME 42 and 50 (Wayland), sway (Wayland, view only), and XFCE, Cinnamon, MATE, KDE and Openbox (X11).
 - Wayland: opening Screens > Monitors makes the desktop ask before sharing. On KDE, press **Approve**. On GNOME, turn on **Allow Remote Interaction**, then press **Share**; without it, screens are view only. sway and other desktops without remote control are view only. Windows of X11 apps show too. On GNOME, only characters on the current keyboard layout type.
-- Not on Linux yet: a screen's brightness, contrast and tint, tilting the playspace, Windows media and audio controls, and eye tracking controls.
+- Not on Linux yet: mouse side button binds, the Ctrl + Shift + F7 to F9 hotkeys, a screen's brightness, contrast and tint, tilting the playspace, Windows media and audio controls, and eye tracking controls.
 
 Text looks sharpest with the Linux desktop at a high resolution and display scaling.
 
