@@ -6,12 +6,12 @@ LegendPanel is a SteamVR panel that sits on your wrist or in the room, in 15 com
 
 ## ⬇️ Download
 
-<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-421.png" alt="Download Legend Panel 4.2.1" width="371"></a>
+<a href="https://github.com/Encapsulation/LegendPanel/releases/latest/download/LegendPanel.exe"><img src="docs/download-button-422.png" alt="Download Legend Panel 4.2.2" width="371"></a>
 
 One file: no installer, nothing to unpack. On Linux, also get **install-linux.sh** ([how to install](#linux)). To update, replace the exe; settings are kept. [All releases](https://github.com/Encapsulation/LegendPanel/releases)
 
-**VirusTotal (4.2.1):** [0 of 70 security vendors flagged it](https://www.virustotal.com/gui/file/f6a6512148c7a54f737ec69eb9bbecb9b91fd746c0c878b5a7ed7160173974df)  
-SHA256: `f6a6512148c7a54f737ec69eb9bbecb9b91fd746c0c878b5a7ed7160173974df`
+**VirusTotal (4.2.2):** [0 of 70 security vendors flagged it](https://www.virustotal.com/gui/file/b257ca61474a428ff65899ed816fc447deb6faa07fdc67074061597d371428c8)  
+SHA256: `b257ca61474a428ff65899ed816fc447deb6faa07fdc67074061597d371428c8`
 
 Windows may show "Windows protected your PC" the first time, because the app isn't code-signed yet. Click **More info**, then **Run anyway**.
 
@@ -76,7 +76,7 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 - Teleport: hold, aim the arc, let go. Glide or jump, or one button for teleport and drag.
 - Space drag with momentum, friction and gravity, stick turn, Fix floor and Reset space.
 - Hide walls: SteamVR's boundary walls stay hidden, on by default (Space > Space Setup).
-- Summon: click both sticks and the panel (or the watch) comes to you.
+- Summon: click both sticks and the panel comes to you. The watch can come instead (Hands > Watch).
 
 ### Eyes and face (with LegendEye)
 - Eye control of the panel: look to press, eye typing, a cursor that follows your eyes, calibration that keeps tuning itself.
@@ -99,6 +99,14 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 ### The menu
 - Every setting in VR and in the desktop window, with an explanation on hover. Settings search finds any of them, by keyword or (optional, on your PC) by meaning. Without eye control, the panel's Menu opens the full menu in VR; with it, the eye-tracked menu.
 - A tutorial on the first start and with each new version, and settings backup with undo.
+
+## What's new in 4.2.2
+
+- Clicking both sticks brings the panel to the front by default. Saved screens open after a SteamVR restart with the panel hidden.
+- 3D mode, control bar, camera and active window buttons work in the full menu, and Bring here undocks a docked screen.
+- Voice on a screen's bar types the full phrase, emoji work in text shortcuts, and key binds for either hand work in Game mode.
+
+[Full 4.2.2 notes](RELEASE_4.2.2.md)
 
 ## What's new in 4.2.1
 
@@ -182,8 +190,8 @@ Windows may show "Windows protected your PC" the first time, because the app isn
 
 ## Getting started
 1. Run LegendPanel.exe. It starts in the Windows tray, with no window. On Linux, see [Linux](#linux).
-2. Put on your headset. The first time, the panel asks whether to start with SteamVR. Look at **Yes** or point your laser at it.
-3. Turn your left wrist toward you to see the panel. Squeeze the grip with your other hand to pick it up and move it. Let go on a wrist to wear it there, or anywhere else to leave it in the room.
+2. Put on your headset. The first time, the panel asks whether to start with SteamVR. Point your laser at **Yes** and pull the trigger.
+3. The panel is in front of you. Click both sticks any time to bring it back there. Squeeze the grip to pick it up and move it. Let go on a wrist to wear it there, or anywhere else to leave it in the room.
 
 You can also open the panel from its button in the SteamVR dashboard's bottom bar, and change every setting from the tray icon.
 
